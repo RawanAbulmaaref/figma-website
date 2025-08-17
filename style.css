@@ -1,0 +1,228 @@
+/* Global */
+body {font-family: 'Poppins', sans-serif;}
+.nav-link {color:#212832 !important; font-weight:500;}
+.logo-text {color:#181e4b;}
+
+/* Hero */
+.hero-section {
+  padding: 160px 0 80px;
+  background: url("assets/bg-shape.png") no-repeat top right/contain;
+}
+.hero-title {
+  font-size: 65px;
+  font-weight: 700;
+  color:#181e4b;
+  line-height: 1.2;
+}
+.hero-title .underline {
+  text-decoration: underline;
+  text-decoration-color: #df6951;
+}
+.hero-subtitle {color:#5e6282; margin-top:20px; font-size:16px;}
+.btn-yellow {
+  background:#f1a501; color:#fff; border:none; border-radius:10px;
+  box-shadow:0px 20px 35px rgba(241,165,1,0.15);
+}
+.btn-orange {
+  background:#df6951; color:#fff; border:none;
+  border-radius:50px; padding:12px 25px;
+}
+.play-btn span {color:#686d77; font-weight:500;}
+.btn-orange i {font-size:18px;}
+
+/* Services */
+.service-card {
+  border: none !important;
+  background: transparent !important;  /* شيل الخلفية */
+  box-shadow: none !important;         /* شيل الظل */
+  border-radius: 0 !important;         /* شيل تدوير الزوايا */
+  transition: .3s;
+}
+
+.service-card.active {
+  box-shadow: none !important;
+}
+
+.service-card:hover {
+  transform: translateY(-5px);
+}
+
+
+/* Destinations */
+.destination-card {
+  border: none;
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: 0px 20px 40px rgba(0,0,0,0.08);
+  height: auto;   /* خليها أوتو */
+}
+
+.destination-card img {
+  height: 200px;   /* تحكمي في طول الصورة */
+  object-fit: cover;
+}
+
+
+/* Steps */
+.icon-step {
+  width:48px; height:48px;
+  border-radius:12px;
+  display:flex; align-items:center; justify-content:center;
+  color:#fff;
+}
+
+/* Testimonials */
+.testimonial-card p {color:#5e6282; font-size:14px;}
+
+/* Logos */
+.logo-img {max-height:50px; opacity:0.7;}
+
+/* Newsletter */
+.newsletter {
+  background: linear-gradient(135deg, #f4f0fe 0%, #eaf9ff 100%);
+  border-radius:20% 60% 90% 70%;
+}
+.newsletter h2 {color:#14183e; font-size:24px;}
+
+/* Footer */
+footer {background:#f8f9fa;}
+footer a {color:#5e6282; text-decoration:none;}
+footer a:hover {text-decoration:underline;}
+.subscribe-box {
+  background: #f5f7fa;
+  border-radius: 30px;
+  position: relative;
+  overflow: hidden;
+}
+
+/* SVG الدوائر */
+.circle-bg {
+  position: absolute;
+  width: 250px;
+  height: 250px;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.top-right {
+  top: -50px;
+  right: -70px;
+}
+
+.bottom-right {
+  bottom: -50px;
+  right: -70px;
+}
+
+/* خلي المحتوى فوق الخلفية */
+.subscribe-box > * {
+  position: relative;
+z-index:1;
+}
+:root{
+  --heading:#181E4B;
+  --muted:#5E6282;
+  --accent:#DF6951;
+  --warning:#F1A501;
+  --blob:#FFF1E1;
+}
+body{
+  font-family: 'Poppins', sans-serif;
+  color: var(--heading);
+  background: #ffffff;
+}
+
+/* Navbar */
+.brand{ font-weight:700;font-size:1.25rem; }
+.logo-dot{ width:12px;height:12px;border-radius:50%;
+  background: radial-gradient(circle at 30% 30%, #ff7a59, #a52a2a);
+  display:inline-block;}
+.navbar .nav-link{color:#212529;font-weight:500;}
+.navbar .nav-link:hover{ color:var(--accent); }
+.btn-dark{ background:#212832; border-color:#212832; }
+.btn-dark:hover{ background:#000; border-color:#000; }
+
+/* Hero */
+.hero{ padding: 1rem 0 4rem; }
+.eyebrow{ color: var(--accent); letter-spacing: .12em; font-size:.85rem; }
+.hero-title{ font-family: 'Volkhov', serif; line-height:1.05; letter-spacing: -0.02em; color: var(--heading); margin-bottom: 1rem; }
+.w-85{ max-width: 85%; }
+.text-secondary{ color: var(--muted) !important; }
+
+/* underline */
+.swash{ position:relative; display:inline-block; }
+.swash::after{ content:''; position:absolute; left:0; right:0; height:8px; bottom:-6px;
+  background: var(--accent); transform: rotate(-3deg); border-radius:8px; }
+
+/* Buttons */
+.btn-warning{ background: var(--warning); border-color: var(--warning);
+  box-shadow: 0 20px 35px rgba(241,165,1,.35);}
+.btn-warning:hover{ filter: brightness(0.95); }
+.play-link{ color:#686D77; }
+.play-circle{ width:52px;height:52px;border-radius:50%; background:#DFE2F6;
+  box-shadow: 0 10px 25px rgba(0,0,0,.07) inset; color:#3E3E3E; }
+
+/* Right visuals */
+.hero-blob{ position:absolute; top:0; right:-120px; width:55vw; height:88%;
+  min-height:520px; background: var(--blob); border-bottom-left-radius: 48px 56px;
+  border-bottom-right-radius: 24px; transform: skewX(-8deg);}
+.hero-girl{ max-height: 520px; object-fit: contain; position: relative; z-index: 2; }
+.plane{ position:absolute; width:52px;height:auto;opacity:.9;filter: hue-rotate(195deg) saturate(1.2); z-index:1;}
+.plane-1{ top: 10%; right: 24%; transform: rotate(18deg) scale(1.05);}
+.plane-2{ top: 32%; right: 4%; transform: rotate(-20deg) scale(0.9); }
+
+@media (max-width: 991.98px){
+  .w-85{max-width:100%;}
+  .hero{ padding-bottom: 2rem; }
+  .hero-blob{ right:-40px; width:80vw; height:70%; }
+  .hero-girl{ max-height: 420px; }
+}.hero-image-wrapper {
+  position: relative;
+  display: inline-block;
+}
+
+.hero-girl {
+  max-height: 520px;
+  display: block;
+  border-radius: 20px;
+}
+
+.hero-image-wrapper::after {
+  content: "";
+  position: absolute;
+  top: 0; right: 0; bottom: 0; left: 0;
+  background: linear-gradient(to left, rgba(0,0,0,0.3), transparent 60%);
+  border-radius: 20px; /* نفس border-radius عشان يبقى ناعم */
+  pointer-events: none; /* عشان ما يمنعش الضغط على اللينك */
+}
+.hero-girl {
+  max-height: 520px;
+  object-fit: contain;
+  position: relative;
+  z-index: 2;
+  box-shadow: -60px 0px 80px -20px rgba(0, 0, 0, 0.25); /* ظل جاي من الشمال */
+  border-radius: 20px; /* لو عايزة الحواف ناعمة */
+}
+/* Testimonials Custom CSS */
+.testimonial-card {
+  border: none;
+}
+
+.user-img {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+}
+
+.dot {
+  width: 12px;
+  height: 12px;
+  background-color: #c5c5c5;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.dot.active {
+  background-color: #0d6efd; /* Bootstrap primary color */
+}
+
